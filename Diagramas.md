@@ -1,5 +1,3 @@
-# Diagramas
-
 ## Diagrama de Caso de Uso
 
 ![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/17502e96-e209-4f38-bf63-2ad8029fec49)
