@@ -1,0 +1,34 @@
+# Diagramas
+
+## Diagrama de Caso de Uso
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/17502e96-e209-4f38-bf63-2ad8029fec49)
+
+## Diagrama de Classes
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/7094c4b5-4dfa-4c11-8abf-90f8ccfe2761)
+
+## Diagrama de Máquina de Estados
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/251dc842-c434-4308-a6bd-1435ca63f2b5)
+
+## Diagrama de Sequência
+
+### Add PlayGround
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/41e2b5e6-90b5-4d01-b7bd-8e32b6649c49)
+
+### Booking
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/80890f6f-bb03-4d2b-8842-244209b89cbb)
+
+### Create Team
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/0df22349-b3f0-458e-bd4d-6aafb959dca3)
+
+### Register
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/059ad364-9f67-4521-af55-aea1e5935e2e)
+
+
+
