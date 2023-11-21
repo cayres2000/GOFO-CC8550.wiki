@@ -8,7 +8,7 @@
 
 ### Descrição do Diagrama de Classes
 
-![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/8b253d37-6f70-41c3-962a-e4739c951a21)
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/391d1209-bf50-46e0-98d0-29725e082285)
 
 ## Diagrama de Máquina de Estados
 
