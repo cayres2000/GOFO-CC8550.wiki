@@ -282,8 +282,8 @@ Localização: | Aplicação
 Objetos de      Teste: | Registro de Usuários
 Casos de   Teste: | Teste de registro de   usuários
 Pré-Condicao: | Acessar a Tela de   "Sign Up"
-Procedimento: | 1-Preencher   corretamente o campo "user name" . 2-Preencher corretamente o campo   "Password". 3-Preencher corretamente o campo "Email".   4-Preencher corretamente o campo "Phone Number". 5-Selecionar a   opcao de "Player" ou "Playground owner" no campo   "Role". 6-Selecionar a caixa de termos de servico. 7-Enviar os   dados ao selecionar o botao "Continue".
-Resultado      Esperado: | Cadastro do player salvo.
+Procedimento: | 1-Preencher   corretamente o campo "user name" . 2-Preencher corretamente o campo   "Password". 3-Preencher corretamente o campo "Email".   4-Preencher corretamente o campo "Phone Number". 5-Selecionar a   opção de "Player" ou "Playground owner" no campo   "Role". 6-Selecionar a caixa de termos de serviço. 7-Enviar os   dados ao selecionar o botão "Continue".
+Resultado      Esperado: | Cadastro do usuário salvo.
 
 
 
@@ -370,8 +370,8 @@ Localizacao: | Aplicação
 Objetos de      Teste: | Registro de Usuários
 Casos de   Teste: | Teste de registro de   usuários com input errado
 Pre-Condicao: | Acessar a Tela de   "Sign Up"
-Procedimento: | 1-Preencher   errado o campo "user name" . 2-Preencher errado o campo   "Password". 3-Preencher errado o campo "Email".   4-Preencher errado o campo "Phone Number". 5-Selecionar a opcao de   "Player" ou "Playground Owner" no campo "Role".   6-Selecionar a caixa de termos de servico. 7-Enviar os dados ao selecionar o   botao "Continue".
-Resultado      Esperado: | Cadastro do player nao sera   salvo e retornara erro.
+Procedimento: | 1-Preencher   errado o campo "user name" . 2-Preencher errado o campo   "Password". 3-Preencher errado o campo "Email".   4-Preencher errado o campo "Phone Number". 5-Selecionar a opção de   "Player" ou "Playground Owner" no campo "Role".   6-Selecionar a caixa de termos de servico. 7-Enviar os dados ao selecionar o   botão "Continue".
+Resultado      Esperado: | Cadastro do usuário não será   salvo e retornara erro.
 
 
 
