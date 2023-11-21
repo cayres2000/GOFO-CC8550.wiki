@@ -369,7 +369,7 @@ Criticidade: | Alta
 Localizacao: | Aplicação
 Objetos de      Teste: | Registro de Usuários
 Casos de   Teste: | Teste de registro de   usuários com input errado
-Pre-Condicao: | Acessar a Tela de   Registration
+Pre-Condicao: | Acessar a Tela de   "Sign Up"
 Procedimento: | 1-Preencher   errado o campo "user name" . 2-Preencher errado o campo   "Password". 3-Preencher errado o campo "Email".   4-Preencher errado o campo "Phone Number". 5-Selecionar a opcao de   "Player" ou "Playground Owner" no campo "Role".   6-Selecionar a caixa de termos de servico. 7-Enviar os dados ao selecionar o   botao "Continue".
 Resultado      Esperado: | Cadastro do player nao sera   salvo e retornara erro.
 
