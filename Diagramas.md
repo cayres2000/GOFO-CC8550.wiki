@@ -2,6 +2,20 @@
 
 ![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/17502e96-e209-4f38-bf63-2ad8029fec49)
 
+### Descrição Caso de Uso
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/328530e3-c49a-47b4-af06-d0440f7cbc32)
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/e7e52bf8-a6be-42ee-a2d2-b3098324caef)
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/69b7b10a-ca46-4703-85e9-c95ca79d7cd4)
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/bc04ecb1-3fd3-48fe-a8d5-dd76ab4cf648)
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/5f3a13c9-ce61-403f-b32d-4a34468e18d1)
+
+***
+
 ## Diagrama de Classes
 
 ![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/7094c4b5-4dfa-4c11-8abf-90f8ccfe2761)
@@ -9,6 +23,8 @@
 ### Descrição do Diagrama de Classes
 
 ![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/cdc630e1-2d5e-4b26-ad68-132c594847aa)
+
+***
 
 ## Diagrama de Máquina de Estados
 
