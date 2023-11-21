@@ -8,7 +8,7 @@
 
 ### Descrição do Diagrama de Classes
 
-![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/391d1209-bf50-46e0-98d0-29725e082285)
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/cdc630e1-2d5e-4b26-ad68-132c594847aa)
 
 ## Diagrama de Máquina de Estados
 
@@ -31,6 +31,11 @@
 ### Register
 
 ![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/059ad364-9f67-4521-af55-aea1e5935e2e)
+
+### Descrição Diagrama de Sequência
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/0832a936-d1e3-4475-ab3f-04aaf41e61b2)
+
 
 
 
