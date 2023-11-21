@@ -6,6 +6,10 @@
 
 ![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/7094c4b5-4dfa-4c11-8abf-90f8ccfe2761)
 
+### Descrição do Diagrama de Classes
+
+![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/8b253d37-6f70-41c3-962a-e4739c951a21)
+
 ## Diagrama de Máquina de Estados
 
 ![image](https://github.com/cayres2000/GOFO-CC8550/assets/72108170/251dc842-c434-4308-a6bd-1435ca63f2b5)
